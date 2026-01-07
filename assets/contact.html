@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operating Systems - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact Us</h1>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="content.html">Content</a>
+            <a href="comparison.html">Comparison</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <div>
+        <h2>Contact Us</h2>
+
+        <form id="contact-form">
+
+            <label>Full Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Email Address:</label>
+            <input type="email" name="email" required>
+
+            <label>Phone Number:</label>
+            <input type="tel" name="phone">
+
+            <label>Subject:</label>
+            <select name="subject">
+                <option></option>
+                <option>Feedback</option>
+                <option>Question</option>
+                <option>Collaboration</option>
+                <option>Other</option>
+            </select>
+
+            <label>Message:</label>
+            <textarea name="message" required></textarea>
+
+            <label>Country:</label>
+            <input type="text" name="country">
+
+            <label>Company/School:</label>
+            <input type="text" name="company">
+
+            <label>Preferred Contact Method:</label>
+            <br>
+
+            <input type="radio" name="method" value="Email">
+            Email
+            <br>
+
+            <input type="radio" name="method" value="Phone">
+            Phone
+            <br>
+
+            <label>How did you hear about us?</label>
+            <select name="source">
+                <option></option>
+                <option>Friend</option>
+                <option>School</option>
+                <option>Internet</option>
+                <option>Other</option>
+            </select>
+
+            <label>What OS do you use on PC?</label>
+            <select name="pc-os">
+                <option></option>
+                <option>Windows</option>
+                <option>Linux</option>
+                <option>macOS</option>
+                <option>Other</option>
+            </select>
+
+            <label>What OS do you use on Mobile?</label>
+            <select name="mobile-os">
+                <option></option>
+                <option>Android</option>
+                <option>iOS</option>
+                <option>Other</option>
+            </select>
+
+            <button id="submit-btn" type="submit">
+                Send Message
+            </button>
+
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Operating Systems World. All rights reserved.</p>
+        <p><a href="#top">Back to top ↑</a></p>
+    </footer>
+
+</body>
+</html>
